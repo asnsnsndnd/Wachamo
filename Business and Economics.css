@@ -1,0 +1,127 @@
+
+
+.fbus, .sbus {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+.page-wrapper {
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+
+.fbus {
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.fbus h3 {
+    color: #004d99;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.fbus h4 {
+    color: #333;
+    font-size: 1.2em;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+.fbus p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.fbus p a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+
+.fbus img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%; 
+    margin: 15px auto;
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.fbus h5, .fbus p {
+    text-align: center;
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+
+.sbus {
+    padding: 10px 0;
+}
+
+.sbus h5 {
+    color: #004d99;
+    font-size: 1.5em;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.sbus h4 {
+    color: #333;
+    font-size: 1.3em;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.sbus p {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+
+.line3 p {
+    white-space: pre-line; 
+    padding-left: 20px;
+    border-left: 3px solid #ff6600;
+    background-color: #fff9f0;
+    padding: 15px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+@media (min-width: 992px) {
+    .page-wrapper {
+        flex-direction: row; 
+        padding: 40px 20px;
+    }
+
+    
+    .fbus {
+        flex: 0 0 300px; 
+        order: 1;
+    }
+
+    
+    .sbus {
+        flex: 1; 
+        order: 2;
+        padding-left: 30px;
+    }
+}

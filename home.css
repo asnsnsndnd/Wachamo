@@ -1,0 +1,326 @@
+.fhome{
+    height:auto;
+}
+
+
+
+
+.homepcture {
+    width: 800px;
+    height: 500px; 
+    position: relative;
+    overflow: hidden; 
+    margin: 0 auto; 
+   top:60px;
+   right:150px;
+   
+}
+.slide {
+    
+    max-width: 300px;
+    max-height: 400px;
+    min-width:full;
+    min-height:full;
+    position: absolute; 
+    top: 0;
+    left: 0;
+    opacity: 0; 
+    transition: opacity 0.5s ease-in-out; 
+    border-radius:40px;
+}
+@keyframes slideshow {
+    0% {
+        opacity: 0; 
+    }
+    6.66% { 
+        opacity: 1; 
+    }
+    25% { 
+        opacity: 1; 
+    }
+    31.66% { 
+        opacity: 0; 
+    }
+    100% {
+        opacity: 0; 
+    }
+    0% {
+        opacity: 0; 
+    }
+    6.66% { 
+        opacity: 1; 
+    }
+    25% { 
+        opacity: 1; 
+    }
+    31.66% { 
+        opacity: 0; 
+    }
+    100% {
+        opacity: 0; 
+    }
+    6.66% {
+        opacity: 1; 
+    }
+    25% { 
+        opacity: 1; 
+    }
+    31.66% { 
+        opacity: 0;
+    }
+    
+}
+
+.slide {
+    animation: slideshow 15s infinite;
+}
+
+
+.slide:nth-child(2) {
+    animation-delay: 3.75s; 
+}
+.slide:nth-child(3) {
+    animation-delay: 7.5s; /* 3.75s * 2 */
+}
+.slide:nth-child(4) {
+    animation-delay: 11.25s; /* 3.75s * 3 */
+}
+.slide:nth-child(5) {
+    animation-delay: 11.25s; /* 3.75s * 3 */
+}
+.slide:nth-child(6) {
+    animation-delay: 11.25s; /* 3.75s * 3 */
+}
+.slide:nth-child(7) {
+    animation-delay: 11.25s; /* 3.75s * 3 */
+}
+.slide:nth-child(8) {
+    animation-delay: 11.25s; /* 3.75s * 3 */
+}
+.slide:nth-child(9) {
+    animation-delay: 11.25s; /* 3.75s * 3 */
+}
+.slide:nth-child(10) {
+    animation-delay: 11.25s; /* 3.75s * 3 */
+}
+.slide:nth-child(11) {
+    animation-delay: 11.25s; /* 3.75s * 3 */
+}
+.slide:nth-child(12) {
+    animation-delay: 11.25s; /* 3.75s * 3 */
+}
+.slide:nth-child(13) {
+    animation-delay: 11.25s; /* 3.75s * 3 */
+}
+
+
+
+:root {
+            --wcu-red: #980428;
+            --bg-gray: #f9f9f9;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff;
+            color: var(--text-color);
+        }
+
+        /* Top Header Search */
+        .header-search {
+            padding: 10px 5%;
+            display: flex;
+            justify-content: flex-end;
+            background: #fff;
+            border-bottom: 2px solid var(--wcu-red);
+        }
+   
+
+        .search-box select, .search-box input {
+            padding: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .search-box button {
+            background: var(--wcu-red);
+            color: white;
+            border: none;
+            padding: 5px 15px;
+            cursor: pointer;
+        }
+
+        /* Hero Slider */
+        .slider-container {
+          
+           
+            text-align: center;
+          margin-bottom:100px;
+          display:flex;
+          flex-direction:column;
+         
+          align-items: center;
+          justify-content: center;
+          padding: 0 40px;
+        }
+
+        .slider-container img {
+            width: 95%;
+            max-width: 1000px;
+            height: auto;
+            border: 3px solid white;
+        }
+
+        .slider-btns {
+          margin-right: 400px;
+          margin-top: -80px;
+          position: relative;
+          z-index: 200px;
+        }
+
+        .slider-btns input {
+            padding: 5px 15px;
+            cursor: pointer;
+        }
+
+        /* Layout */
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px 5%;
+            gap: 20px;
+        }
+
+        .news-column {
+            flex: 2;
+            min-width: 300px;
+        }
+
+        .sidebar-column {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        /* News Styling */
+        .news-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .news-item img {
+            width: 150px;
+            height: 100px;
+            object-fit: cover;
+        }
+
+        .news-item h4 {
+            margin: 0;
+            font-size: 1rem;
+            color: #000;
+        }
+
+        .news-date {
+            font-size: 0.8rem;
+            color: #666;
+            margin: 5px 0;
+        }
+
+        /* Sidebar Widgets */
+        .widget {
+            margin-bottom: 30px;
+        }
+
+        .widget-header {
+            background: var(--wcu-red);
+            color: white;
+            padding: 10px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        /* Announcements Scrolling */
+        .marquee-box {
+            height: 250px;
+            overflow: hidden;
+            border: 1px solid #ddd;
+            padding: 10px;
+            background: #fff;
+        }
+
+        .marquee-content {
+            animation: scrollUp 20s linear infinite;
+        }
+
+        .marquee-content:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollUp {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-50%); }
+        }
+
+        .announcement-link {
+            display: block;
+            margin-bottom: 15px;
+            color: blue;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .blink-img {
+            width: 25px;
+            vertical-align: middle;
+        }
+
+        /* Lists */
+        .quick-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .quick-links li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .quick-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        /* Calendar Table Styling */
+        .calendar-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+., [12/31/2025 7:22 PM]
+.calendar-table th {
+            background: var(--wcu-red);
+            color: white;
+            padding: 5px;
+        }
+
+        .calendar-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .news-item { flex-direction: column; }
+            .news-item img { width: 100%; height: auto; }
+        }

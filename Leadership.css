@@ -1,0 +1,100 @@
+
+
+.lead {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 30px; 
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    font-family: Arial, sans-serif;
+}
+
+
+.lead figure, .m5 {
+    width: 100%; 
+    max-width: 300px; 
+    margin: 0;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.lead figure:hover, .m5:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+ 
+.lead img, .m5 img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; 
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+
+.lead figcaption, .t5 {
+    padding: 10px 0;
+}
+
+.lead figcaption h4, .t5 h4 {
+    color: #004d99;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.lead figcaption p, .t5 p {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+
+.lead a, .m5 a {
+    color: #ff6600;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.lead a:hover, .m5 a:hover {
+    text-decoration: underline;
+}
+
+
+@media (min-width: 600px) {
+    .lead figure, .m5 {
+        width: calc(50% - 30px); 
+    }
+}
+
+
+@media (min-width: 900px) {
+    .lead figure, .m5 {
+        width: calc(33.333% - 20px); 
+    }
+}
+
+@media (min-width: 1200px) {
+    .lead figure, .m5 {
+        width: calc(25% - 22.5px); 
+    }
+}
+
+
+@media (min-width: 600px) {
+    .m5 {
+        
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+    }
+}

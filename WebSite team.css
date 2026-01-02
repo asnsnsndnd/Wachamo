@@ -1,0 +1,38 @@
+
+
+.mainn {
+    padding: 40px 20px;
+    margin: 0 auto;
+    max-width: 700px; 
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.mainn h1 {
+    text-align: center;
+    color: #004d99; 
+    font-size: 2em;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #ccc;
+    padding-bottom: 10px;
+}
+
+
+.team {
+    padding: 20px;
+    background-color: #f0f8ff; 
+    border-radius: 8px;
+}
+
+
+.team p {
+   
+    white-space: pre-wrap; 
+    line-height: 2.2; 
+    font-size: 1.1em;
+    color: #333;
+}
+

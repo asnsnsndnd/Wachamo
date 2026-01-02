@@ -1,0 +1,198 @@
+
+
+.faca {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.faca img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px auto; 
+    border-radius: 8px;
+}
+
+.pp {
+    text-align: center;
+    font-weight: bold;
+    margin: 5px 0;
+    color: #333;
+}
+
+.faca p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.faca h5 {
+    color: #004d99;
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+
+
+.saca {
+    overflow-x: auto; 
+    padding: 10px;
+    margin-bottom: 30px;
+}
+
+.saca table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px; 
+}
+
+.saca th, .saca td {
+    border: 1px solid #ddd;
+    padding: 10px 8px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.saca tr:first-child {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+
+@media (min-width: 900px) {
+    .faca {
+        display: flex;
+        align-items: flex-start; 
+    }
+
+    .faca img {
+        flex: 0 0 250px; 
+        margin-right: 30px;
+        margin-bottom: 0;
+        margin-top: 0;
+    }
+
+    /* የጽሑፍ ክፍል */
+    .faca > div {
+        flex: 1; 
+    }
+}
+
+
+
+.allall {
+    display: flex;
+    flex-direction: column; 
+    padding: 20px 10px;
+    margin-bottom: 30px;
+}
+
+.fall, .sall, .tall {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #f7f7f7;
+}
+
+.allall h2 {
+    color: #007bff;
+    font-size: 1.4em;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.allall ul {
+    list-style: none;
+    padding: 0;
+}
+
+.allall li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+
+@media (min-width: 900px) {
+    .allall {
+        flex-direction: row; 
+        justify-content: space-between;
+    }
+
+    .fall, .sall, .tall {
+        flex: 1 1 30%; 
+    }
+}
+
+
+
+
+h1 {
+    text-align: center;
+    color: #ff6600;
+    margin: 30px 0 20px 0;
+    font-size: 2em;
+}
+
+
+.sallall, .tallall, .fallall, .fiallall, .siallall, .seallall {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+    padding: 20px 10px;
+    margin-bottom: 20px;
+}
+
+
+.sallall > div, .tallall > div, .fallall > div, .fiallall > div, .siallall > div, .seallall > div {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.sallall h2, .tallall h2, .fallall h2, .fiallall h2, .siallall h2, .seallall h2 {
+    color: #004d99;
+    font-size: 1.3em;
+    margin-bottom: 15px;
+}
+
+.sallall ul, .tallall ul, .fallall ul, .fiallall ul, .siallall ul, .seallall ul {
+    list-style-type: square; 
+    padding-left: 20px;
+}
+
+.sallall li, .tallall li, .fallall li, .fiallall li, .siallall li, .seallall li {
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+
+.eallall {
+    padding: 20px 10px;
+}
+
+
+
+@media (min-width: 900px) {
+    .sallall, .tallall, .fallall, .fiallall, .siallall, .seallall {
+        flex-direction: row; 
+        justify-content: space-between;
+    }
+
+    .sallall > div, .tallall > div, .fallall > div, .fiallall > div, .siallall > div, .seallall > div {
+        flex: 1 1 30%; 
+        margin-right: 20px;
+    }
+
+    
+    .sallall > div:last-child, .tallall > div:last-child, .fallall > div:last-child, .fiallall > div:last-child, .siallall > div:last-child, .seallall > div:last-child {
+        margin-right: 0;
+    }
+    
+    
+    .fallall {
+        justify-content: flex-start;
+    }
+    .fallall > div:nth-child(2) {
+        margin-right: 20px;
+    }
+}

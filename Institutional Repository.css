@@ -1,0 +1,163 @@
+
+.inst {
+    display: flex;
+    flex-direction: column; 
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    gap: 30px; 
+    font-family: Arial, sans-serif;
+}
+
+
+.finst {
+    padding: 20px;
+    background-color: #e6f7ff; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.finst h3 {
+    color: #004d99;
+    font-size: 1.4em;
+    border-bottom: 2px solid #b3d9ff;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    margin-top: 5px;
+}
+
+
+.finst p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+}
+
+.finst p a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+
+.sinst {
+    padding: 10px 0;
+}
+
+.sinst > p:first-child {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px dotted #ccc;
+    text-align: justify;
+}
+
+.sinst .col {
+    color: #333;
+    font-size: 1.5em;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+
+.sinst ul {
+    list-style-type: none; 
+    padding-left: 0;
+    margin-bottom: 30px;
+}
+
+.sinst ul li {
+    margin-bottom: 5px;
+    padding: 5px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sinst ul li a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.sinst ul li a:hover {
+    color: #004d99;
+    padding-left: 5px; 
+}
+
+
+.sinst h3:last-of-type {
+    color: #004d99;
+    font-size: 1.5em;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+
+.sinst > div {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    transition: box-shadow 0.3s;
+}
+
+.sinst > div:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.sinst > div p:first-child a {
+    font-weight: bold;
+    color: #007bff;
+    text-decoration: none;
+    line-height: 1.4;
+    display: block;
+    font-size: 1.1em;
+}
+
+.sinst > div p:first-child a:hover {
+    color: #ff6600;
+}
+
+.sinst > div p:nth-child(2) {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.sinst > div p:nth-child(3) {
+    font-size: 0.95em;
+    color: #777;
+    max-height: 40px; 
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; 
+    -webkit-box-orient: vertical;
+}
+
+
+@media (min-width: 992px) {
+    .inst {
+        flex-direction: row; 
+        align-items: flex-start;
+        padding: 40px 20px;
+    }
+
+    
+    .finst {
+        flex: 0 0 320px; 
+        order: 1;
+    }
+
+    
+    .sinst {
+        flex: 1; 
+        order: 2;
+        padding-left: 30px;
+    }
+}

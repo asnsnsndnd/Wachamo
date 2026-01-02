@@ -1,0 +1,153 @@
+/
+
+.page-wrapper-med {
+    
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    font-family: Arial, sans-serif;
+}
+
+
+.fmedi {
+    padding: 20px;
+    background-color: #e6fff7; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.fmedi h3, .fmedi h4 {
+    color: #008060; 
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #b3ffda;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+.fmedi h3:first-of-type {
+    margin-top: 5px;
+}
+
+
+.fmedi p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.fmedi p a:hover {
+    color: #004d99;
+    text-decoration: underline;
+}
+
+
+.fmedi p {
+    margin: 5px 0;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #333;
+}
+
+
+
+.smedi {
+    padding: 10px 0;
+}
+
+.smedi h3 {
+    color: #008060;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.smedi p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+
+.smedi div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.smedi img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.smedi .line {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-left: 5px solid #008060;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+.smedi .line p {
+    font-size: 15px;
+    white-space: pre-wrap; 
+    line-height: 1.8;
+}
+
+
+.smedi div:last-of-type h4 {
+    color: #008060;
+    margin-top: 30px;
+    font-size: 1.2em;
+}
+.smedi div:last-of-type p {
+    font-weight: bold;
+    font-style: italic;
+    color: #666;
+}
+
+
+@media (min-width: 992px) {
+    .page-wrapper-med {
+        flex-direction: row; 
+        padding: 40px 20px;
+    }
+
+    
+    .fmedi {
+        flex: 0 0 320px; 
+        order: 1;
+    }
+
+    
+    .smedi {
+        flex: 1; 
+        order: 2;
+        padding-left: 30px;
+    }
+
+    
+    .smedi div:first-child {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    .smedi div:first-child p {
+        flex: 1;
+        margin-right: 20px;
+    }
+    .smedi img {
+        width: 100%;
+        max-width: 300px;
+        order: 2;
+    }
+}

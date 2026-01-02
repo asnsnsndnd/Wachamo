@@ -1,0 +1,150 @@
+
+
+.ofice {
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    font-family: Arial, sans-serif;
+}
+
+
+.ofice > div:first-child {
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.ofice > div:first-child h3 {
+    color: #8B0000; 
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+.ofice > div:first-child h3:first-of-type {
+    margin-top: 5px;
+}
+
+
+.ofice > div:first-child p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.ofice > div:first-child p a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+
+.ofice > div:first-child p {
+    margin: 5px 0;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #333;
+}
+
+
+
+.ofice > div:last-child {
+    padding: 10px 0;
+}
+
+.ofice .wcu3 {
+    color: #8B0000;
+    font-size: 1.8em;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.ofice .wcu3 a {
+    color: #8B0000;
+    font-size: 1.2em;
+    font-weight: normal;
+    text-decoration: none;
+}
+.ofice .wcu3 a:hover {
+    text-decoration: underline;
+}
+
+
+
+.wcuimag {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+}
+
+.wcuimag img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.ofice > div:last-child p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 15px;
+    color: #444;
+}
+.wcuimag p:first-of-type {
+    font-weight: bold;
+    color: #333;
+}
+
+
+.ofice > div:last-child .swcu p:last-of-type,
+.ofice > div:last-child .swcu p:nth-last-child(2) {
+    text-align: left;
+    font-weight: bold;
+    font-style: italic;
+    color: #666;
+    margin: 5px 0;
+}
+@media (min-width: 992px) {
+    .ofice {
+        flex-direction: row; 
+        padding: 40px 20px;
+    }
+
+    
+    .ofice > div:first-child {
+        flex: 0 0 320px; 
+        order: 1;
+    }
+
+    
+    .ofice > div:last-child {
+        flex: 1;
+        order: 2;
+        padding-left: 30px;
+    }
+
+    
+    .wcuimag {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    .wcuimag img {
+        width: 100%;
+        max-width: 300px;
+        margin-right: 25px;
+    }
+    .wcuimag p {
+        flex: 1;
+        margin-top: 0;
+    }
+}

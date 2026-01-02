@@ -1,0 +1,149 @@
+
+
+.page-wrapper-eng {
+    
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    font-family: Arial, sans-serif;
+}
+
+
+.firstdiv {
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.firstdiv h2 {
+    color: #004d99;
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.firstdiv .hpart1, .firstdiv .hpart2 {
+    margin-top: 25px;
+}
+
+.firstdiv hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 10px 0;
+}
+
+
+.firstdiv p a {
+    color: #333;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.firstdiv p a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+
+.firstdiv p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+.firstdiv .dean {
+    font-weight: bold;
+}
+
+
+
+.seconddiv {
+    padding: 10px 0;
+}
+
+.seconddiv .coll {
+    color: #004d99;
+    font-size: 1.8em;
+    margin-bottom: 5px;
+}
+
+.seconddiv p:nth-child(2) { 
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+.seconddiv p:nth-child(3) { 
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+.seconddiv img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 15px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.seconddiv p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.seconddiv h3, .seconddiv h4 {
+    color: #007bff;
+    font-size: 1.4em;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #eee;
+}
+
+
+.seconddiv div p:nth-child(2), .seconddiv div p:nth-child(3) {
+    padding-left: 15px;
+    text-indent: -15px; 
+}
+@media (min-width: 992px) {
+    .page-wrapper-eng {
+        flex-direction: row; 
+        padding: 40px 20px;
+    }
+
+    
+    .firstdiv {
+        flex: 0 0 320px; 
+        order: 1;
+    }
+
+    
+    .seconddiv {
+        flex: 1; 
+        order: 2;
+        padding-left: 30px;
+    }
+
+    
+    .seconddiv img {
+        float: right;
+        margin-left: 25px;
+        width: 40%;
+        max-width: 250px;
+    }
+
+    
+    .seconddiv p:nth-child(4) {
+        overflow: hidden; 
+    }
+}

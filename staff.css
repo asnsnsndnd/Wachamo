@@ -1,0 +1,110 @@
+
+
+.mainn {
+    padding: 30px 20px;
+    margin: 0 auto;
+    max-width: 600px; 
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.mainn h2 {
+    text-align: center;
+    color: #004d99; 
+    font-size: 1.8em;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #ccc;
+    padding-bottom: 10px;
+}
+
+
+.ddp {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    padding: 15px;
+    background-color: #e6f0ff; 
+    border-radius: 6px;
+}
+
+
+.ddp p a {
+    color: #007bff;
+    text-decoration: none;
+    padding: 8px 12px;
+    border: 1px solid #b3d9ff;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+    display: inline-block;
+    font-size: 0.95em;
+    font-weight: 500;
+}
+
+.ddp p a:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+
+.mainn .h33 {
+    text-align: center;
+    color: #333;
+    font-size: 1.5em;
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 15px;
+}
+
+
+.ddpp, .ddppp {
+    padding: 10px 0;
+    text-align: center; 
+}
+
+
+.ddpp p, .ddppp p {
+    margin: 5px 0;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #555;
+}
+.ddpp p:first-child {
+    font-weight: bold;
+    color: #004d99;
+    font-size: 1.1em;
+}
+
+
+.ddpp p a {
+    color: #ff6600; 
+    text-decoration: none;
+}
+.ddpp p a:hover {
+    text-decoration: underline;
+}
+
+
+.ddppp {
+    padding-top: 5px;
+    border-top: 1px dashed #ccc;
+    margin-top: 10px;
+}
+.ddppp p {
+    font-weight: bold;
+    color: #333;
+}
+
+
+
+@media (min-width: 480px) {
+    
+    .ddpp, .ddppp {
+        text-align: left;
+        padding-left: 50px; 
+    }
+}

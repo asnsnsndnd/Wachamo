@@ -1,0 +1,98 @@
+
+
+.resch {
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1000px;
+    font-family: Arial, sans-serif;
+}
+
+
+.resch > div:first-child {
+    padding: 20px;
+    background-color: #e8f5e9; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.resch > div:first-child h3 {
+    color: #38761d; 
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #a8e6a8;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+.resch > div:first-child h3:first-of-type {
+    margin-top: 5px;
+}
+
+
+.resch > div:first-child p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 8px 0;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.resch > div:first-child p a:hover {
+    color: #38761d;
+    text-decoration: underline;
+}
+
+
+.resch > div:first-child p {
+    margin: 5px 0;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #333;
+}
+.resch > div:first-child p a {
+    color: #38761d;
+}
+.resch > div:first-child p a:hover {
+    color: #ff6600;
+}
+
+
+
+.resch > div:last-child {
+    padding: 10px 0;
+}
+
+.resch > div:last-child h3 {
+    color: #38761d;
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #ccc;
+}
+
+
+
+@media (min-width: 768px) {
+    .resch {
+        flex-direction: row; 
+        align-items: flex-start;
+        padding: 40px 20px;
+    }
+
+    
+    .resch > div:first-child {
+        flex: 0 0 320px; 
+        order: 1;
+    }
+
+    
+    .resch > div:last-child {
+        flex: 1; 
+        order: 2;
+        padding-left: 30px;
+    }
+}

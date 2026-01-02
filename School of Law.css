@@ -1,0 +1,147 @@
+
+.page-wrapper-law {
+    
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    font-family: Arial, sans-serif;
+}
+
+
+.fschhol {
+    padding: 20px;
+    background-color: #fff8e1; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.fschhol h3, .fschhol h4 {
+    color: #cc9900; 
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ffeb99;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+.fschhol h3:first-of-type {
+    margin-top: 5px;
+}
+.fschhol h4 {
+    font-size: 1.2em;
+}
+
+
+.fschhol p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.fschhol p a:hover {
+    color: #cc9900;
+    text-decoration: underline;
+}
+
+
+.fschhol img.nimge {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 15px auto 10px auto;
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid #ffeb99;
+}
+
+.fschhol h4:last-of-type, .fschhol p {
+    text-align: center;
+    margin: 5px 0;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #333;
+}
+.fschhol p a {
+    color: #cc9900;
+}
+.fschhol p a:hover {
+    color: #007bff;
+}
+
+
+
+.sschool {
+    padding: 10px 0;
+}
+
+.sschool h3 {
+    color: #cc9900;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.sschool p, .sschool div p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.sschool p:first-of-type {
+    font-style: italic;
+    font-weight: bold;
+    color: #555;
+}
+
+
+.sschool div:last-child p {
+    text-align: left;
+    margin: 5px 0;
+}
+.sschool div:last-child p:nth-child(2) {
+    font-weight: bold;
+    color: #333;
+    margin-top: 15px;
+}
+.sschool div:last-child p:nth-child(3) {
+    font-style: italic;
+    color: #666;
+}
+
+
+@media (min-width: 992px) {
+    .page-wrapper-law {
+        flex-direction: row; 
+        padding: 40px 20px;
+    }
+
+    
+    .fschhol {
+        flex: 0 0 320px; 
+        order: 1;
+    }
+
+    
+    .sschool {
+        flex: 1; 
+        order: 2;
+        padding-left: 30px;
+    }
+
+    
+    .fschhol h4:last-of-type, .fschhol p {
+        text-align: left;
+    }
+    .fschhol img.nimge {
+        margin-left: 0;
+    }
+}

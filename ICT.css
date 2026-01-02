@@ -1,0 +1,144 @@
+
+.page-wrapper-ict {
+    
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    font-family: Arial, sans-serif;
+}
+
+
+.fict {
+    padding: 20px;
+    background-color: #e6f0ff; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.fict h3 {
+    color: #004d99; 
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #b3d9ff;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+.fict h3:first-of-type {
+    margin-top: 5px;
+}
+
+
+.fict p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 8px 0;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.fict p a:hover {
+    color: #004d99;
+    text-decoration: underline;
+}
+
+
+.fict p {
+    margin: 5px 0;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #333;
+}
+.fict p:nth-child(n+6) { 
+    text-align: center; 
+}
+.fict p:nth-child(6) { 
+    font-weight: bold;
+    color: #004d99;
+    margin-top: 15px;
+}
+
+
+
+.sict {
+    padding: 10px 0;
+}
+
+.sict h3 {
+    color: #004d99;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+
+.sict img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 15px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.sict p, .sict div p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+
+.sict ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+.sict ul li {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"><circle cx="5" cy="5" r="5" fill="%23007bff"/></svg>') no-repeat left 8px;
+    background-size: 8px;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+    font-size: 15px;
+    color: #333;
+}
+
+
+@media (min-width: 992px) {
+    .page-wrapper-ict {
+        flex-direction: row; 
+        padding: 40px 20px;
+    }
+
+    
+    .fict {
+        flex: 0 0 320px; 
+        order: 1;
+    }
+
+    
+    .sict {
+        flex: 1; 
+        order: 2;
+        padding-left: 30px;
+    }
+    
+    
+    .sict img {
+        float: right;
+        margin: 5px 0 15px 25px;
+        max-width: 300px;
+    }
+
+    
+    .fict p:nth-child(n+6) {
+        text-align: left;
+    }
+}

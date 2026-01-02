@@ -1,0 +1,516 @@
+/* 
+   RESET
+ */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/*
+   HEADER
+*/
+header{
+  width: 100%;
+  background-color: rgb(134, 14, 14);
+}
+
+/* 
+   TOP AREA (LOGO + TITLE)
+ */
+.cont{
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+
+.imgg img{
+  width: 130px;
+  height: 130px;
+}
+
+.wache{
+  color: rgb(224, 217, 217);
+  margin-left: 20px;
+  line-height: 22px;
+}
+
+/* 
+   HAMBURGER
+ */
+#menu-toggle{
+  display: none;
+}
+
+.hamburger{
+  display: none;
+  font-size: 32px;
+  color: white;
+  padding: 15px 20px;
+  cursor: pointer;
+  background-color: rgb(106, 3, 3);
+}
+
+/* 
+   NAVBAR
+ */
+nav{
+  width: 100%;
+  background-color: rgb(106, 3, 3);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.navv,
+.home{
+  list-style: none;
+}
+
+nav a{
+  color: gainsboro;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 10px;
+  display: inline-block;
+}
+
+nav a:hover{
+  color: rgb(244, 165, 47);
+}
+
+/* 
+   DROPDOWN MENU
+*/
+.dropdown{
+  display: none;
+  position: absolute;
+  background-color: rgb(106, 3, 3);
+  list-style: none;
+  min-width: 220px;
+  z-index: 1000;
+}
+
+.dropdown li a{
+  padding: 10px 20px;
+  display: block;
+}
+
+.dropdown li a:hover{
+  background-color: rgb(226, 155, 0);
+  color: white;
+}
+
+/* Show dropdown on hover (desktop) */
+.navv li:hover .dropdown{
+  display: block;
+}
+
+/* 
+   MOBILE STYLES
+ */
+@media (max-width: 768px){
+
+  /* Top section stacked */
+  .cont{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .wache{
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  /* Show hamburger */
+  .hamburger{
+    display: block;
+  }
+
+  /* Hide menu by default */
+  nav{
+    flex-direction: column;
+    display: none;
+  }
+
+  /* Show menu when hamburger clicked */
+  #menu-toggle:checked + .hamburger + nav{
+    display: flex;
+  }
+
+  nav > div,
+  nav > section{
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  nav a{
+    width: 100%;
+    font-size: 14px;
+  }
+
+  /* Dropdown becomes inline */
+  .dropdown{
+    position: static;
+    min-width: 100%;
+  }
+
+  .navv li:hover .dropdown{
+    display: block;
+  }
+}
+
+/* 
+   TABLET STYLES
+ */
+@media (min-width: 769px) and (max-width: 1024px){
+
+  nav a{
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .imgg img{
+    width: 110px;
+    height: 110px;
+  }
+
+  .wache{
+    font-size: 14px;
+  }
+}
+.mainn{
+width: 100vw;
+height: 100vh;
+background-color: ;
+
+
+}
+., [12/31/2025 9:12 AM]
+/*
+   RESET
+ */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* 
+   HEADER
+*/
+header{
+  width: 100%;
+  background-color: rgb(134, 14, 14);
+}
+
+/* 
+   TOP AREA (LOGO + TITLE)
+ */
+.cont{
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+
+.imgg img{
+  width: 130px;
+  height: 130px;
+}
+
+.wache{
+  color: rgb(224, 217, 217);
+  margin-left: 20px;
+  line-height: 22px;
+}
+
+/* 
+   HAMBURGER
+ */
+#menu-toggle{
+  display: none;
+}
+
+.hamburger{
+  display: none;
+  font-size: 32px;
+  color: white;
+  padding: 15px 20px;
+  cursor: pointer;
+  background-color: rgb(106, 3, 3);
+}
+
+/* 
+   NAVBAR
+ */
+nav{
+  width: 100%;
+  background-color: rgb(106, 3, 3);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.navv,
+.home{
+  list-style: none;
+}
+
+nav a{
+  color: gainsboro;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 10px;
+  display: inline-block;
+}
+
+nav a:hover{
+  color: rgb(244, 165, 47);
+}
+
+/* 
+   DROPDOWN MENU
+ */
+.dropdown{
+  display: none;
+  position: absolute;
+  background-color: rgb(106, 3, 3);
+  list-style: none;
+  min-width: 220px;
+  z-index: 1000;
+}
+
+.dropdown li a{
+  padding: 10px 20px;
+  display: block;
+}
+
+.dropdown li a:hover{
+  background-color: rgb(226, 155, 0);
+  color: white;
+}
+
+/* Show dropdown on hover (desktop) */
+.navv li:hover .dropdown{
+  display: block;
+}
+
+/* 
+   MOBILE STYLES
+ */
+@media (max-width: 768px){
+
+  /* Top section stacked */
+  .cont{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .wache{
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  /* Show hamburger */
+  .hamburger{
+    display: block;
+  }
+
+  /* Hide menu by default */
+  nav{
+    flex-direction: column;
+    display: none;
+  }
+
+  /* Show menu when hamburger clicked */
+  #menu-toggle:checked + .hamburger + nav{
+    display: flex;
+  }
+
+  nav > div,
+  nav > section{
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  nav a{
+    width: 100%;
+    font-size: 14px;
+  }
+
+  /* Dropdown becomes inline */
+  .dropdown{
+    position: static;
+    min-width: 100%;
+  }
+
+  .navv li:hover .dropdown{
+    display: block;
+  }
+}
+
+/* 
+   TABLET STYLES
+ */
+@media (min-width: 769px) and (max-width: 1024px){
+
+  nav a{
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .imgg img{
+    width: 110px;
+    height: 110px;
+  }
+
+  .wache{
+    font-size: 14px;
+  }
+}
+
+
+.foott{
+  background-color: rgba(107, 9, 9, 1);
+  width: 100%;
+  height: auto; 
+  padding-bottom: 30px;
+  border:2px solid black:
+}
+
+/* 
+   FOOTER MAIN
+ */
+.fot{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+  flex-wrap: wrap; /* ✅ important */
+}
+
+/* 
+   HEADINGS
+ */
+h5{
+  color: rgb(174, 167, 155);
+  font-size: 20px;
+  margin-bottom: 15px;
+  text-decoration: underline;
+}
+
+/*
+   PARAGRAPHS & LINKS
+*/
+p{
+  line-height: 28px;
+}
+
+p a{
+  color: rgb(255, 153, 0);
+  text-decoration: none;
+}
+
+p a:hover{
+  text-decoration: underline;
+}
+
+/* 
+   TEXT COLOR HELPER
+ */
+.w{
+  color: rgb(174, 167, 155);
+  text-decoration: underline;
+}
+
+.w a{
+  text-decoration: none;
+}
+
+/* 
+   COPYRIGHT
+*/
+.copy{
+  color: rgb(174, 167, 155);
+  text-align: center;
+  margin-top: 30px;
+  padding: 10px;
+}
+
+/* 
+   SOCIAL ICONS
+ */
+.icon{
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin-top: 20px;
+}
+
+.icon a{
+  display: block;
+  color: rgb(255, 153, 0);
+  font-size: 20px;
+}
+
+.icon a:hover{
+  color: white;
+}
+
+/* 
+   TABLET (2 COLUMNS)
+ */
+@media (max-width: 1024px){
+
+  .fot{
+    justify-content: center;
+  }
+
+  .fot > div{
+    width: 45%;
+  }
+
+}
+
+/* 
+   MOBILE (1 COLUMN)
+ */
+@media (max-width: 768px){
+
+  .fot{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .fot > div{
+    width: 100%;
+  }
+
+  h5{
+    font-size: 18px;
+  }
+
+  p{
+    line-height: 26px;
+  }
+
+  .icon{
+    gap: 25px;
+    color:blue
+  }
+}

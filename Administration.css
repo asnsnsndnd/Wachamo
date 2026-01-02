@@ -1,0 +1,57 @@
+
+h2 {
+    text-align: center;
+    color: #004d99;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+
+.table-responsive-wrapper {
+    overflow-x: auto; 
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px; 
+    margin-bottom: 20px;
+}
+
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px 8px; 
+    text-align: left;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+
+th {
+    background-color: #f2f2f2;
+    color: #333;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f0f0f0;
+}
+
+
+@media (min-width: 768px) {
+    
+    table {
+        min-width: 100%;
+    }
+}

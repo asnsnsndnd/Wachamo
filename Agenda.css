@@ -1,0 +1,69 @@
+
+
+.age {
+    display: flex;
+    flex-direction: column; 
+    padding: 20px 10px;
+    margin: 0 auto;
+    max-width: 1000px;
+    gap: 20px; 
+}
+
+
+.age > div {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+
+.age > div:first-child {
+    background-color: #f7f7f7;
+}
+
+
+.age h3 {
+    color: #004d99;
+    font-size: 1.3em;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+
+.age p {
+    margin: 8px 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+.age a {
+    color: #333;
+    text-decoration: none;
+}
+
+.age a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+
+
+@media (min-width: 768px) {
+    .age {
+        flex-direction: row; 
+        align-items: flex-start; 
+    }
+
+   
+    .age > div:first-child {
+        flex: 0 0 300px; 
+    }
+
+    
+    .age > div:last-child {
+        flex: 1; 
+        padding: 25px;
+    }
+}

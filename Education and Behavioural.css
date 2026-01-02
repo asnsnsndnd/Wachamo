@@ -1,0 +1,117 @@
+
+
+.page-wrapper-edu {
+    
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    font-family: Arial, sans-serif;
+}
+
+
+.fedu {
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.fedu h3, .fedu h4 {
+    color: #004d99;
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+
+.fedu p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.fedu p a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+
+.fedu img.nimge {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%; 
+    margin: 15px auto 10px auto;
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid #ccc;
+}
+
+.fedu h4, .fedu p {
+    text-align: center;
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+
+.sedu {
+    padding: 10px 0;
+}
+
+.sedu h3 {
+    color: #004d99;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.sedu h4 {
+    color: #333;
+    font-size: 1.4em;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    border-bottom: 1px dotted #ccc;
+    padding-bottom: 5px;
+}
+
+.sedu p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+
+.sedu > div p {
+    padding-left: 10px;
+    border-left: 3px solid #ff6600;
+    margin-top: 10px;
+    background-color: #fafafa;
+}
+
+@media (min-width: 992px) {
+    .page-wrapper-edu {
+        flex-direction: row; 
+        padding: 40px 20px;
+    }
+
+    
+    .fedu {
+        flex: 0 0 320px; 
+        order: 1;
+    }
+
+    
+    .sedu {
+        flex: 1; 
+        order: 2;
+        padding-left: 30px;
+    }
+}

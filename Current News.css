@@ -1,0 +1,86 @@
+
+.cur {
+    display: flex;
+    flex-direction: column; 
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    gap: 30px;
+}
+
+
+.fcur, .scur {
+    display: flex;
+    flex-direction: column; 
+    gap: 25px; 
+}
+
+
+.ffcur, .fffcur, .ffffcur, .fffffcur, .cur6, .cur7, .cur9, .cur8, .cur10,
+.scur > div, .scur1, .scur2, .scur3, .scur4, .scur5, .scur6, .scur7, .scur11 {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #ffffff;
+    overflow: hidden; 
+}
+
+
+.fcur p:first-child, .scur p:first-child {
+    font-weight: bold;
+    color: #333;
+    font-size: 1em;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+
+.fcur img, .scur img {
+    width: 100%;
+    height: auto;
+    max-height: 200px; 
+    object-fit: cover; 
+    border-radius: 4px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+
+.fcur p:nth-child(3), .scur p:nth-child(3) {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+    max-height: 40px; 
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; 
+    -webkit-box-orient: vertical;
+}
+
+
+.fcur a, .scur a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.fcur a:hover, .scur a:hover {
+    color: #ff6600;
+}
+
+
+
+@media (min-width: 768px) {
+    .cur {
+        flex-direction: row; 
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    
+    .fcur, .scur {
+        flex: 1 1 50%;
+    }
+}

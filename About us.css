@@ -1,0 +1,120 @@
+
+
+
+
+.Aboutus {
+    padding: 10px;
+    margin: 0 auto;
+    max-width: 1200px; 
+    font-family: Arial, sans-serif;
+}
+
+
+.sec1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sec1 img {
+    max-width: 100%; 
+    height: auto;
+    border-radius: 8px; 
+    display: block;
+}
+
+/*information president */
+.p11 {
+    margin-bottom: 30px;
+    padding: 0 10px;
+}
+
+.name {
+    text-align: center;
+    font-size: 1.2em;
+    color: #333; 
+    margin: 5px 0;
+}
+
+.p1, .p2, .p3 {
+    padding: 10px 0;
+    line-height: 1.7;
+    font-size: 16px;
+    text-align: justify;
+}
+
+/*  (Vision, Mission, Values) */
+.mainn {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px; 
+    padding: 0 10px;
+}
+
+.vis, .mis, .val {
+    padding: 20px;
+    background-color: #f9f9f9; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.mainn h2 {
+    font-size: 1.5em;
+    color: #007bff; /* ለማድመቅ */
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+@media (min-width: 600px) {
+    /* mis and vis */
+    .mainn {
+        flex-direction: row;
+        flex-wrap: wrap; 
+        justify-content: space-between;
+    }
+
+    .vis, .mis, .val {
+        flex: 1 1 calc(50% - 10px); /* 50% gap */
+    }
+
+    
+    
+}
+
+@media (min-width: 1024px) {
+    /*  (Layout) ለዴስክቶፕ */
+    .Aboutus {
+        display: flex; 
+        flex-wrap: wrap;
+    }
+
+    
+    .sec1 {
+        flex: 0 0 350px; 
+        margin-right: 30px;
+        order: 1; 
+    }
+
+    .p11 {
+        flex: 1; 
+        padding: 0;
+        order: 2;
+    }
+
+   
+    .mainn {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        width: 100%; 
+        margin-top: 40px;
+        order: 3; 
+    }
+
+    .vis, .mis, .val {
+        flex: 1 1 33.33%; /* for equal space */
+        margin-right: 20px;
+    }
+
+    .val {
+        margin-right: 0;
+    }
+}

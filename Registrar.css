@@ -1,0 +1,138 @@
+
+
+.reg {
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    font-family: Arial, sans-serif;
+}
+
+
+.reg > div:first-child {
+    padding: 20px;
+    background-color: #f7fff0; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.reg > div:first-child h3 {
+    color: #4CAF50; 
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #d9ead3;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+.reg > div:first-child h3:first-of-type {
+    margin-top: 5px;
+}
+
+
+.reg > div:first-child p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.reg > div:first-child p a:hover {
+    color: #4CAF50;
+    text-decoration: underline;
+}
+
+
+.reg > div:first-child h5, .reg > div:first-child p {
+    margin: 5px 0;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #333;
+    text-align: center; 
+}
+.reg > div:first-child h5 {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #4CAF50;
+}
+
+
+
+.sreg {
+    padding: 10px 0;
+}
+
+.sreg h3 {
+    color: #4CAF50;
+    font-size: 1.8em;
+    margin-bottom: 5px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+.sreg h5 {
+    color: #333;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.sreg p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+
+.reg > div:last-child {
+    text-align: center;
+    padding: 10px 0;
+}
+.reg img.mm2 {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+@media (min-width: 992px) {
+    .reg {
+        flex-direction: row; 
+        align-items: flex-start;
+        padding: 40px 20px;
+    }
+
+    
+    .reg > div:first-child {
+        flex: 0 0 320px; 
+        order: 1;
+    }
+
+    
+    .reg > div:nth-child(2) {
+        flex: 1;
+        order: 2;
+        padding-right: 20px;
+    }
+    
+    
+    .reg > div:last-child {
+        flex: 0 0 200px; 
+        order: 3;
+        text-align: right;
+    }
+    .reg img.mm2 {
+        width: 100%;
+        max-width: 180px; 
+    }
+
+    
+    .reg > div:first-child h5, .reg > div:first-child p {
+        text-align: left;
+    }
+}

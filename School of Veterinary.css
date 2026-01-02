@@ -1,0 +1,141 @@
+
+
+.page-wrapper-vet {
+    
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+    font-family: Arial, sans-serif;
+}
+
+
+.fvet {
+    padding: 20px;
+    background-color: #f7fff0; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.fvet h3 {
+    color: #38761d; 
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #d9ead3;
+    padding-bottom: 5px;
+    margin-top: 5px;
+}
+
+
+.fvet p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.fvet p a:hover {
+    color: #38761d;
+    text-decoration: underline;
+}
+
+
+.fvet img.nimge {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%; 
+    margin: 15px auto 10px auto;
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid #38761d;
+}
+
+.fvet h4, .fvet p {
+    text-align: center;
+    margin: 5px 0;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #333;
+}
+.fvet h4 {
+    color: #38761d;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+.fvet p a {
+    color: #38761d;
+}
+.fvet p a:hover {
+    color: #007bff;
+}
+
+
+
+.svet {
+    padding: 10px 0;
+}
+
+.svet h3 {
+    color: #38761d;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.svet p, .svet div p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.svet p:first-of-type {
+    font-style: italic;
+    font-weight: bold;
+    color: #555;
+}
+
+
+.svet p:last-of-type {
+    margin-top: 30px;
+    text-align: center;
+    font-weight: bold;
+    color: #cc9900; 
+    font-size: 1.1em;
+}
+
+
+@media (min-width: 992px) {
+    .page-wrapper-vet {
+        flex-direction: row; 
+        padding: 40px 20px;
+    }
+
+   
+    .fvet {
+        flex: 0 0 320px; 
+        order: 1;
+    }
+
+    
+    .svet {
+        flex: 1; 
+        order: 2;
+        padding-left: 30px;
+    }
+
+   
+    .fvet h4, .fvet p {
+        text-align: left;
+    }
+    .fvet img.nimge {
+        margin-left: 0;
+    }
+}

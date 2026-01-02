@@ -1,0 +1,94 @@
+
+
+.call {
+    display: flex;
+    flex-direction: column; 
+    padding: 20px 15px;
+    margin: 0 auto;
+    max-width: 1000px;
+    gap: 30px; 
+}
+
+
+.fcall {
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.fcall h3 {
+    color: #004d99;
+    font-size: 1.3em;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+
+.fcall p {
+    margin: 8px 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+.fcall p a {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    padding: 3px 0;
+}
+
+.fcall p a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+
+.scall {
+    padding: 20px 0;
+    text-align: center;
+}
+
+.scall p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.scall a {
+    background-color: #ff6600; 
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block; 
+}
+
+.scall a:hover {
+    background-color: #e65c00;
+}
+@media (min-width: 768px) {
+    .call {
+        flex-direction: row; 
+        align-items: flex-start;
+    }
+
+    
+    .fcall {
+        flex: 0 0 300px; 
+        order: 1;
+        margin-top: 0;
+    }
+
+    
+    .scall {
+        flex: 1; 
+        order: 2;
+        padding: 20px 30px; 
+        text-align: left; 
+    }
+}
